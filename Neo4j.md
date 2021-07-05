@@ -1,7 +1,11 @@
 ## Table of Contents
+#### [Graph](https://github.com/odos-dev/mesa/wiki/Nodes#nodes)
 #### [Nodes](https://github.com/odos-dev/mesa/wiki/Nodes#nodes)
 * [Person](https://github.com/odos-dev/mesa/wiki/Nodes#bust_in_silhouette---person)
 * [Teams](https://github.com/odos-dev/mesa/wiki/Nodes#basketball--teams)
+
+# Graph Schema
+![Mosaico_db - rodrigofreitas.com](https://github.com/odos-dev/mesa/blob/main/Mosaico_db.png?raw=true)
 
 # Nodes
 

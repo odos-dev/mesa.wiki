@@ -1,14 +1,11 @@
-[Nodes](https://github.com/odos-dev/mesa/wiki/Nodes/_edit#nodes)
+## Table of Contents
+#### [Nodes](https://github.com/odos-dev/mesa/wiki/Nodes/_edit#nodes)
 * [Person](https://github.com/odos-dev/mesa/wiki/Nodes/_edit#person)
 * [Teams](https://github.com/odos-dev/mesa/wiki/Nodes/_edit#person)
 
 # Nodes
-## Notation
-|:key:|<sup>*</sup>|<sup>U</sup>|
-|-|-|-|
-|index|Not Null|Unique|
 
-## Person
+## :bust_in_silhouette:   Person
 **Properties**<br />
 | :key: name<sup>*</sup><sup>U</sup> | fullname | birth | gender | email<sup>*</sup><sup>U</sup>  | phone<sup>*</sup>  |
 |-|-|-|-|-|-|
@@ -21,14 +18,20 @@ CREATE [BTREE] INDEX [person_index] [IF NOT EXISTS] FOR (n:Person) ON (n.name)
 CREATE CONSTRAINT [unique_person] [IF NOT EXISTS] ON (n:Person) ASSERT n.name IS UNIQUE
 ```
 
-## Teams
+## :basketball:  Teams
 **Properties**<br />
 | :key: name<sup>*</sup><sup>U</sup> | 
 |-|
 
 **Constraints**
 ```python
-CREATE [BTREE] INDEX [person_index] [IF NOT EXISTS] FOR (n:Person) ON (n.name)
-CREATE CONSTRAINT [unique_person] [IF NOT EXISTS] ON (n:Person) ASSERT n.name IS UNIQUE
+CREATE [BTREE] INDEX [team_index] [IF NOT EXISTS] FOR (t:Team) ON (t.name)
+CREATE CONSTRAINT [unique_team] [IF NOT EXISTS] ON (t:Person) ASSERT t.name IS UNIQUE
 ```
 # Relationships
+
+
+## Notation
+|:key:|<sup>*</sup>|<sup>U</sup>|
+|-|-|-|
+|index|Not Null|Unique|

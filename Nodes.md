@@ -1,7 +1,7 @@
 ## Table of Contents
-#### [Nodes](https://github.com/odos-dev/mesa/wiki/Nodes/_edit#nodes)
-* [Person](https://github.com/odos-dev/mesa/wiki/Nodes/_edit#person)
-* [Teams](https://github.com/odos-dev/mesa/wiki/Nodes/_edit#person)
+#### [Nodes](https://github.com/odos-dev/mesa/wiki/Nodes#nodes)
+* [Person](https://github.com/odos-dev/mesa/wiki/Nodes#bust_in_silhouette--person)
+* [Teams](https://github.com/odos-dev/mesa/wiki/Nodes#basketball--teams)
 
 # Nodes
 

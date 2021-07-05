@@ -1,23 +1,34 @@
-# Nodes
-## Person
-* name
-* fullname
-* birth
-* gender
-* email
-* phone
+[Nodes](https://github.com/odos-dev/mesa/wiki/Nodes/_edit#nodes)
+* [Person](https://github.com/odos-dev/mesa/wiki/Nodes/_edit#person)
+* [Teams](https://github.com/odos-dev/mesa/wiki/Nodes/_edit#person)
 
-**Constrains**
+# Nodes
+## Notation
+|:key:|<sup>*</sup>|<sup>U</sup>|
+|-|-|-|
+|index|Not Null|Unique|
+
+## Person
+**Properties**<br />
+| :key: name<sup>*</sup><sup>U</sup> | fullname | birth | gender | email<sup>*</sup><sup>U</sup>  | phone<sup>*</sup>  |
+|-|-|-|-|-|-|
+
+**Constraints**
+```python
+#birth is timestamp
+# NOT NULL CONSTRAINT HAVE TO BE ON BUSINNESS FACADE, BECAUSE IT IS ONLY SUPORTED IN ENTERPRISE EDITION
+CREATE [BTREE] INDEX [person_index] [IF NOT EXISTS] FOR (n:Person) ON (n.name)
+CREATE CONSTRAINT [unique_person] [IF NOT EXISTS] ON (n:Person) ASSERT n.name IS UNIQUE
+```
+
+## Teams
+**Properties**<br />
+| :key: name<sup>*</sup><sup>U</sup> | 
+|-|
+
+**Constraints**
 ```python
 CREATE [BTREE] INDEX [person_index] [IF NOT EXISTS] FOR (n:Person) ON (n.name)
 CREATE CONSTRAINT [unique_person] [IF NOT EXISTS] ON (n:Person) ASSERT n.name IS UNIQUE
-#birth is timestamp
-# NOT NULL CONSTRAINT HAVE TO BE ON BUSINNESS FACADE, BECAUSE IT IS ONLY SUPORTED IN ENTERPRISE EDITION
-CREATE CONSTRAINT [person_notnull] [IF NOT EXISTS] ON (n:Person) ASSERT n.name IS NOT NULL
-CREATE CONSTRAINT [person_notnull] [IF NOT EXISTS] ON (n:Person) ASSERT n.email IS NOT NULL
-CREATE CONSTRAINT [person_notnull] [IF NOT EXISTS] ON (n:Person) ASSERT n.phone IS NOT NULL
-
-
-
-
+```
 # Relationships
